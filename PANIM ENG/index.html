@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" class="notranslate">
+<html lang="he" dir="rtl" class="notranslate" translate="no">
 <head>
   <meta charset="UTF-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Preserving the Legacy of the Pan York and Pan Crescent Ma'apilim Along the Sea Trail</title>
+  <title>שימור מורשת מעפילי "הפאנים" לאורך חופי הים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --primary: #0F2C59;
@@ -16,77 +19,70 @@
       --text-muted: #64748B;
       --border: #E2E8F0;
     }
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Rubik', sans-serif;
       background-color: var(--bg-light);
       color: var(--text-dark);
-      line-height: 1.7;
-      direction: ltr;
+      line-height: 1.6;
+      direction: rtl;
     }
+
     .container {
-      max-width: 1000px;
+      max-width: 1050px;
       margin: 0 auto;
       padding: 0 20px;
+      width: 100%;
     }
+
+    /* Header */
     header {
       background: linear-gradient(135deg, #0A192F 0%, #0F2C59 100%);
       color: #ffffff;
-      padding: 50px 20px;
+      padding: 40px 20px 50px;
       text-align: center;
       border-bottom: 5px solid var(--accent);
     }
+
+    .top-bar {
+      display: flex;
+      justify-content: flex-start;
+      margin-bottom: 15px;
+    }
+
+    .lang-btn {
+      background-color: rgba(255, 255, 255, 0.15);
+      color: #ffffff !important;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
     header h1 {
-      font-size: 2.2rem;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
       font-weight: 800;
-      margin-bottom: 14px;
-      color: #ffffff;
-      line-height: 1.4;
-      text-align: center;
+      margin-bottom: 12px;
+      line-height: 1.25;
     }
-    header h1 span {
-      display: block;
-      text-align: center;
-    }
+
     header .subtitle {
-      font-size: 1.25rem;
+      font-size: clamp(1rem, 2vw, 1.25rem);
       color: #E2E8F0;
       font-weight: 500;
-      margin-top: 15px;
     }
-    section {
-      background: #ffffff;
-      margin: 30px 0;
-      padding: 35px 30px;
-      border-radius: 16px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
-      border: 1px solid var(--border);
-    }
-    section h2 {
-      color: var(--primary);
-      font-size: 1.6rem;
-      margin-bottom: 18px;
-      border-bottom: 3px solid var(--accent);
-      display: inline-block;
-      padding-bottom: 5px;
-    }
-    p {
-      margin-bottom: 15px;
-      font-size: 1.05rem;
-    }
-    blockquote {
-      background-color: #FFFDF5;
-      border-left: 5px solid var(--accent);
-      padding: 18px 20px;
-      margin: 20px 0;
-      border-radius: 12px;
-      font-style: italic;
-      color: #451A03;
-    }
+
+    /* Media Grid */
     .media-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -94,112 +90,136 @@
       margin: 25px 0;
       align-items: stretch;
     }
+
     .media-card {
       border-radius: 12px;
       overflow: hidden;
       border: 1px solid var(--border);
       background: #ffffff;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
       text-align: center;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
     }
+
     .media-card img {
       width: 100%;
       height: 200px;
       object-fit: cover;
     }
+
+    .media-card.logo-card {
+      border: 2px solid var(--primary-light);
+      justify-content: center;
+    }
+
     .media-card.logo-card img {
       object-fit: contain;
-      padding: 10px;
-      background-color: #ffffff;
+      padding: 15px;
+      height: 200px;
     }
+
     .media-card .caption {
       padding: 12px;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--text-dark);
-      background-color: #F8FAFC;
-    }
-    /* Video Box Design */
-    .video-card {
       background: #F8FAFC;
-      border: 2px solid var(--primary-light);
-      border-radius: 16px;
-      padding: 24px;
+      margin-top: auto;
+    }
+
+    /* Sections */
+    section {
+      background: #ffffff;
       margin: 25px 0;
-      text-align: center;
+      padding: 30px 35px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+      border: 1px solid var(--border);
     }
-    .video-card-header {
-      font-size: 1.2rem;
-      font-weight: 700;
+
+    section h2 {
       color: var(--primary);
-      margin-bottom: 12px;
+      font-size: 1.55rem;
+      margin-bottom: 16px;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 4px;
     }
-    .video-container {
-      position: relative;
-      padding-bottom: 56.25%;
-      height: 0;
-      overflow: hidden;
-      border-radius: 12px;
-      margin-bottom: 18px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-      background-color: #000000;
+
+    p { margin-bottom: 14px; font-size: 1.05rem; }
+
+    blockquote {
+      background-color: #FFFDF5;
+      border-right: 4px solid var(--accent);
+      padding: 16px 22px;
+      margin: 20px 0;
+      border-radius: 10px 0 0 10px;
+      font-style: italic;
+      font-size: 1.1rem;
+      color: #451A03;
     }
-    .video-container iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
+
+    /* Donation Grid */
+    .donation-banner {
+      text-align: center;
+      background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 100%);
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 25px;
+      margin-bottom: 20px;
     }
-    .video-action-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background-color: #CC0000;
-      color: #ffffff !important;
-      font-weight: 700;
-      font-size: 1.05rem;
-      padding: 14px 28px;
-      border-radius: 30px;
-      text-decoration: none;
-      box-shadow: 0 4px 12px rgba(204, 0, 0, 0.25);
-      transition: background-color 0.2s, transform 0.2s;
+
+    .donation-banner h3 {
+      color: var(--primary);
+      font-size: 1.35rem;
+      margin-bottom: 8px;
     }
-    .video-action-btn:hover {
-      background-color: #990000;
-      transform: scale(1.03);
-    }
+
     .donation-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 18px;
-      margin-top: 25px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-top: 20px;
     }
+
     .donation-card {
       background: #ffffff;
       border: 2px solid var(--border);
-      border-radius: 12px;
-      padding: 24px 12px;
+      border-radius: 10px;
+      padding: 20px 10px;
       text-align: center;
+      transition: all 0.2s ease-in-out;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
+
+    .donation-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary-light);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+
     .donation-card.special-tier {
       border-color: var(--accent);
-      background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 100%);
+      background: #FFFDF5;
     }
+
+    .card-tier {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
     .card-amount {
-      font-size: 1.8rem;
+      font-size: 1.7rem;
       font-weight: 800;
       color: var(--primary);
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
+
     .btn-donate {
       display: block;
       background-color: var(--primary);
@@ -207,178 +227,225 @@
       text-decoration: none;
       font-weight: 700;
       padding: 12px 10px;
-      border-radius: 8px;
-      font-size: 1rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      transition: background 0.2s;
     }
+
     .btn-donate:hover {
       background-color: var(--primary-light);
     }
+
     .btn-special {
       background-color: var(--accent) !important;
     }
+
+    .btn-special:hover {
+      background-color: var(--accent-hover) !important;
+    }
+
+    /* Info Box for Abroad */
+    .abroad-box {
+      background: #F0FDF4;
+      border: 1px solid #16A34A;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-top: 20px;
+      font-size: 0.95rem;
+    }
+
+    .abroad-box h4 {
+      color: #166534;
+      margin-bottom: 8px;
+    }
+
+    .abroad-box ol {
+      margin-right: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* Video Section */
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      margin: 20px 0;
+      background: #000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .video-container iframe {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;
+    }
+
+    /* History Table */
     .history-table {
       width: 100%;
       border-collapse: collapse;
-      margin: 20px 0;
-      font-size: 0.98rem;
+      margin-top: 15px;
+      font-size: 1rem;
     }
+
     .history-table th, .history-table td {
-      padding: 14px 16px;
+      padding: 12px 16px;
       border: 1px solid var(--border);
-      text-align: left;
+      text-align: right;
     }
+
     .history-table th {
       background-color: var(--primary);
       color: #ffffff;
       font-weight: 700;
-      width: 28%;
+      width: 25%;
     }
-    .history-table tr:nth-child(even) {
-      background-color: #F8FAFC;
-    }
+
+    .history-table tr:nth-child(even) { background-color: #F8FAFC; }
+
+    /* Footer */
     footer {
       text-align: center;
-      padding: 40px 20px;
+      padding: 35px 20px;
       color: var(--text-muted);
       font-size: 0.95rem;
       border-top: 1px solid var(--border);
       margin-top: 40px;
     }
-    @media (max-width: 768px) {
+
+    /* Media Queries */
+    @media (max-width: 900px) {
+      .media-grid { grid-template-columns: 1fr 1fr; }
+      .donation-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 20px 18px; }
       .media-grid { grid-template-columns: 1fr; }
+      .donation-grid { grid-template-columns: 1fr 1fr; }
+      .history-table th, .history-table td { display: block; width: 100%; }
+      .history-table th { background-color: #E2E8F0; color: var(--text-dark); }
     }
   </style>
 </head>
-<body class="notranslate">
+<body dir="rtl">
 
-  <!-- Header Section -->
+  <!-- Header -->
   <header>
     <div class="container">
-      <h1>
-        <span>Preserving the Legacy</span>
-        <span>of the Pan York and Pan Crescent Ma'apilim</span>
-        <span>Along the Sea Trail</span>
-      </h1>
-      <div class="subtitle">The torch has been passed to us! Honoring the legacy of the Cyprus Ma’apilim along Israel’s shores.</div>
+      <div class="top-bar">
+        <a href="index.html" class="lang-btn">🌐 English</a>
+      </div>
+      <h1>שימור מורשת מעפילי "הפאנים" לאורך חופי הים</h1>
+      <div class="subtitle">מחברים את הדורות ומנציחים את גבורת "קיבוץ גלויות" ו"עצמאות"</div>
     </div>
   </header>
 
   <main class="container">
     
-    <!-- Hero Section / 3 Images Side by Side -->
-    <section>
-      <div class="media-grid">
-        <div class="media-card">
-          <img src="PANIM.png" alt="The Pan Ships at Sea">
-          <div class="caption">The “Pan” Ma'apilim ships – Kibbutz Galuyot and Atzmaut, on their historic voyage.</div>
-        </div>
-        
-        <div class="media-card logo-card">
-          <img src="%D7%A7%D7%A4%D7%A8%D7%99%D7%A1%D7%99%D7%9F.png" alt="Cyprus Ma'apilim Logo" class="logo-img">
-          <div class="caption">Cyprus Ma'apilim Organization</div>
-        </div>
-
-        <div class="media-card">
-          <img src="%D7%A9%D7%9C%D7%98%20%D7%91%D7%9E%D7%A4%D7%A8%D7%A5.png" alt="Commemorative Sign Model">
-          <div class="caption">A model of the commemorative sign planned for installation along the Sea Trail.</div>
-        </div>
+    <!-- Visual Hero Gallery -->
+    <div class="media-grid">
+      <div class="media-card">
+        <img src="panim.png" alt="הפאן יורק והפאן קרסנט בים">
+        <div class="caption">ספינות "קיבוץ גלויות" ו"עצמאות" בדרכן ההיסטורית</div>
       </div>
+      <div class="media-card logo-card">
+        <img src="cyprus_logo.png" alt="לוגו ארגון מעפילי קפריסין">
+      </div>
+      <div class="media-card">
+        <img src="sign_model.png" alt="מודל שלט הנצחה">
+        <div class="caption">מודל שלט ההנצחה האינטראקטיבי המתוכנן לאורך החוף</div>
+      </div>
+    </div>
 
-      <h2 style="margin-top: 15px;">Dear Members of the “Pan” Family,</h2>
-      <p>On these shores, where the waves of the Mediterranean break, one of the most dramatic and inspiring chapters in the story of Israel’s establishment unfolded. Towards these shores, some 15,500 Ma'apilim – our parents, our grandparents, and perhaps some of you, turned their eyes as they departed from Burgas, Bulgaria, in the largest operation in the history of Aliyah Bet, the movement to bring Jewish Ma'apilim to the country despite British restrictions. This operation was a resounding response to the deportation of the Exodus passengers and a testament to their unbroken spirit.</p>
+    <!-- Main Campaign Hook -->
+    <section>
+      <h2>חברות וחברי משפחת "הפאנים" היקרים,</h2>
+      <p>כ-15,500 מעפילים – הורינו וסבינו – הפליגו מבורגס שבבולגריה על סיפון <strong>הפאן יורק ("קיבוץ גלויות") והפאן קרסנט ("עצמאות")</strong>. הם עברו מסע תלאות, חלמו על חופי הארץ ושרו את "התקווה" בדמעות לפני גירושם למחנות קפריסין.</p>
       
-      <p>They endured an arduous journey on trains across Europe and in the crowded holds of ships, dreaming of the shores of their homeland, and sang “Hatikvah” through their tears before their painful deportation to the detention camps in Cyprus.</p>
+      <p><strong>תודה ענקית לכל מי שכבר נרתם, תרם והניח את החותם הראשוני בסבבים הקודמים!</strong> בזכותכם הגענו עד הלום, אך המסע טרם הסתיים – ואנו זקוקים לכל אחד ואחת מכם כדי לחצות את קו הגמר.</p>
+
+      <p>במסגרת מיזם 30 שלטי ההנצחה לאורך חוף הארץ של ארגון מעפילי קפריסין, יש לנו הזדמנות להבטיח שסיפורן של הפאן יורק והפאן קרסנט ייחקק לתמיד על החוף שאליו כה נכספו.</p>
       
       <blockquote>
-        “Every commemorative sign is a living memorial – a bridge connecting those who walk the trail with the women, men, and crews who were aboard the ships.”
+        "כל שלט הנצחה הוא יד זיכרון חיה – גשר שיחבר בין המטייל לאורך חופי הים לבין סיפור גבורת המעפילים."
       </blockquote>
 
-      <p>The Organization of Cyprus Ma’apilim is working to install 30 commemorative signs and interactive information points along Israel’s coast, telling the stories of all 142 Aliyah Bet ships. A major initiative marking the 80th anniversaries of the Cyprus detention camps and the establishment of the State of Israel, the project aims to honor the Ma'apilim's memory and pass their legacy on to future generations.</p>
-      
-      <p>To complete the installation of the commemorative sign dedicated to the “Pan” ships, we need your support. Together, we can give their story a place of honor on the shores of the land they so deeply longed to reach.</p>
+      <p>🎯 <strong>יעד קהילת "הפאנים": 40,000 ₪</strong> <em>(כחלק מיעד לאומי של 320,000 ₪ להנצחת כלל 142 ספינות ההעפלה)</em></p>
     </section>
 
     <!-- Donation Section -->
     <section id="donate">
-      <div style="text-align: center; margin-bottom: 25px;">
-        <h2 style="border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: 5px; font-size: 1.6rem; color: var(--primary); margin-bottom: 15px;">Help Us Bring This Memorial to Life</h2>
-        <p style="font-size: 1.1rem; line-height: 1.6; color: var(--text-dark); max-width: 850px; margin: 0 auto;">
-          The Organization of Cyprus Ma’apilim has undertaken to raise ₪320,000 for the entire commemorative project. Of this amount, the “Pan” community’s fundraising target is ₪40,000.
-        </p>
-        <p style="font-size: 1.1rem; line-height: 1.6; color: var(--accent); font-weight: 700; max-width: 850px; margin: 12px auto 0 auto;">
-          Choose an amount, dedicate your donation in honor of your loved ones, and become a partner in this journey. Payments abroad must be made by credit card.
-        </p>
+      <div class="donation-banner">
+        <h3>אנו מזמינים אתכם לחקוק את המורשת ולהבטיח את זיכרונם:</h3>
+        <p><strong>תרמו כעת ורשמו את ההקדשה הראויה ליקיריכם</strong> (אשר תונצח בכבוד באתר הארגון).</p>
+        <p style="font-size: 0.95rem; margin-top: 6px; color: var(--text-muted);"><em>רוצים להרחיב את המעורבות? ניתן להקדיש שלט שלם או יותר – לפרטים נוספים פנו לעופר.</em></p>
       </div>
       
       <div class="donation-grid">
-        <div class="donation-card">
-          <div class="card-amount">₪180</div>
-          <a href="https://pay.grow.link/OTkxMDI~609ee4070b8fb715aa68b5173eaf2fdb-MzU0MjQ4OQ" target="_blank" class="btn-donate">Join the journey</a>
-        </div>
-
         <div class="donation-card special-tier">
+          <div class="card-tier">נאמן מורשת</div>
           <div class="card-amount">₪360</div>
-          <a href="https://pay.grow.link/OTkxMDI~f28b5226e8e2972af60dbde9252ef19b-MzU0MjU0Mw" target="_blank" class="btn-donate btn-special">Join the journey</a>
+          <a href="https://pay.grow.link/OTkxMDI~f28b5226e8e2972af60dbde9252ef19b-MzU0MjU0Mw" target="_blank" class="btn-donate btn-special">הצטרפו למסע</a>
         </div>
-
         <div class="donation-card">
+          <div class="card-tier">מייסד נקודה</div>
           <div class="card-amount">₪720</div>
-          <a href="https://pay.grow.link/OTkxMDI~7645ce79d23164ddbc012c17f6367308-MzU0OTAwMQ" target="_blank" class="btn-donate">Join the journey</a>
+          <a href="https://pay.grow.link/OTkxMDI~7645ce79d23164ddbc012c17f6367308-MzU0OTAwMQ" target="_blank" class="btn-donate">הצטרפו למסע</a>
         </div>
-
         <div class="donation-card">
+          <div class="card-tier">מוביל הנתיב</div>
           <div class="card-amount">₪1,500</div>
-          <a href="https://pay.grow.link/OTkxMDI~c0106f819f7fa5e39c9415ae11997e8b-MzU0OTAzNA" target="_blank" class="btn-donate">Join the journey</a>
+          <a href="https://pay.grow.link/OTkxMDI~c0106f819f7fa5e39c9415ae11997e8b-MzU0OTAzNA" target="_blank" class="btn-donate">הצטרפו למסע</a>
         </div>
-
         <div class="donation-card">
-          <div class="card-amount" style="font-size: 1.2rem; margin-top: 10px;">Another amount</div>
-          <a href="https://pay.grow.link/OTkxMDI~1ae44df27a248930a79f9e07e08f2634-MzU0MzY0MA" target="_blank" class="btn-donate">Donate</a>
+          <div class="card-tier">סכום אחר</div>
+          <div class="card-amount" style="font-size: 1.2rem; margin-top: 5px;">לבחירתך</div>
+          <a href="https://pay.grow.link/OTkxMDI~1ae44df27a248930a79f9e07e08f2634-MzU0MzY0MA" target="_blank" class="btn-donate">לתרומה</a>
         </div>
+      </div>
+
+      <!-- International Donors Notice -->
+      <div class="abroad-box">
+        <h4>🌍 תורמים מחו"ל? שימו לב – הנחיות לתשלום בכרטיס אשראי:</h4>
+        <ol>
+          <li><strong>כרטיס אשראי בלבד:</strong> אנו מקבלים כרטיסי אשראי בינלאומיים מוכרים.</li>
+          <li><strong>שדה מספר טלפון בנייד:</strong> יש להזין את המספר <strong>054-4285338</strong> בשדה הטלפון הנייד במערכת.</li>
+          <li><strong>מספר הטלפון האמיתי שלכם:</strong> הוסיפו את מספר הטלפון הבינלאומי שלכם בתיבת ההערות (Notes).</li>
+          <li><strong>אישור:</strong> קבלות נשלחות מיד באמצעות דוא"ל ומסרון (SMS).</li>
+        </ol>
+        <p><em>נא לעדכן אותנו ברגע שהתשלום הושלם כדי שנוכל לאשר את קבלתו!</em></p>
       </div>
     </section>
 
     <!-- Video Testimony Section -->
     <section>
-      <h2>Voices of Those Who Were There</h2>
-      <p>Watch the special video featuring testimonies from Ma'apilim who sailed aboard Kibbutz Galuyot and Atzmaut:</p>
-
-      <div class="video-card">
-        <div class="video-card-header">🎬 The Voyage of the “Pan” Ships: Ma'apilim Aboard Kibbutz Galuyot and Atzmaut Tell Their Stories</div>
-        
-        <div class="video-container">
-          <iframe src="https://www.youtube.com/embed/QXKyeKvH5KQ" title="The Voyage of the Pan Ships - Ma'apilim Tell Their Stories" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
-
-        <a href="https://youtu.be/QXKyeKvH5KQ" target="_blank" class="video-action-btn">
-          ▶ Watch Directly on YouTube
-        </a>
+      <h2>קולם של אלו שהיו שם</h2>
+      <p>צפו בסרטון המיוחד ובו עדויות של מעפילים שהפליגו על "קיבוץ גלויות" ו"עצמאות":</p>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/QXKyeKvH5KQ" title="עדויות מעפילי הפאנים" allowfullscreen></iframe>
       </div>
     </section>
 
-    <!-- Historical Data Table -->
+    <!-- Historical Profile Table -->
     <section>
-      <h2>Historical Profile of Kibbutz Galuyot and Atzmaut</h2>
+      <h2>פרופיל היסטורי: "עצמאות" ו"קיבוץ גלויות"</h2>
       <table class="history-table">
         <tr>
-          <th>Port and date of departure</th>
-          <td>Burgas, Bulgaria – 27 December 1947</td>
+          <th>יציאה ותאריך</th>
+          <td>בורגס, בולגריה | 27 בדצמבר 1947</td>
         </tr>
         <tr>
-          <th>Number of Ma'apilim</th>
-          <td>Approximately 15,500 – the largest single Aliyah Bet operation.</td>
+          <th>מספר המעפילים</th>
+          <td>כ-15,500 מעפילים – מבצע ההעפלה הגדול והמרוכז ביותר בהיסטוריה</td>
         </tr>
         <tr>
-          <th>The voyage</th>
-          <td>Severe overcrowding in the ships’ holds, a high degree of self-discipline, and singing on the decks.</td>
+          <th>המפגש בים</th>
+          <td>31 בדצמבר 1947 – ליווי משחתות בריטיות והנחיה להפלגה לקפריסין למניעת נפגעים רבים ולחימה מדממת</td>
         </tr>
         <tr>
-          <th>The encounter at sea</th>
-          <td>Upon leaving the Dardanelles, the ships were surrounded by British destroyers. An agreement was reached to sail directly to Cyprus to avert a disaster involving mass casualties. On 31 December 1947, British forces boarded the ships as they made their way towards the detention camps.</td>
-        </tr>
-        <tr>
-          <th>In the Cyprus detention camps</th>
-          <td>The Ma'apilim from the “Pan” ships formed the largest group in the detention camps until their release. Many subsequently took part in the War of Independence and helped build the state.</td>
+          <th>קפריסין ותקומה</th>
+          <td>הגרעין המרכזי של קבוצת המעפילים הגדולה במחנות קפריסין, שלחמה במלחמת העצמאות והייתה נדבך מרכזי בבניין המדינה</td>
         </tr>
       </table>
     </section>
@@ -388,9 +455,8 @@
   <!-- Footer -->
   <footer>
     <div class="container">
-      <p><strong>Professor Snunith Shoham</strong>, Chair of the Organization of Cyprus Ma’apilim<br>
-      <strong>The “Pan” Ma'apilim Heritage Team</strong></p>
-      <p style="margin-top: 10px;">For assistance and enquiries, contact Ofer: <a href="tel:+972544285388" style="color: inherit; font-weight: bold; text-decoration: none;">+972-54-428-5388</a></p>
+      <p><strong>פרופ' סנונית שהם</strong>, יו"ר ארגון מעפילי קפריסין | <strong>צוות מורשת ההעפלה</strong></p>
+      <p>לסיוע ופניות – עופר: <a href="tel:+972544285388" style="color: inherit; font-weight: bold; text-decoration: none;">054-428-5388</a></p>
     </div>
   </footer>
 
